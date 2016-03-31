@@ -4,6 +4,7 @@ OpenCurrentClipboardFiles()
 response  
 CurrentClipboardFiles  
 guid ClipboardHandle  
+int TotalSize
 int ItemsCount  
 [node   
       int Size  
