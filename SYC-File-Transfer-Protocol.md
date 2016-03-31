@@ -30,13 +30,6 @@ FilePart
 guid FileHandle  
 int ResponseDataSize(equal size)  
 [char] data  
-
-request
-GetFileCheckSum(guid FileHandle)
-response
-FileCheckSum
-bool CheckSumReady
-int CheckSum
   
 request  
 CloseHandle(guid Handle)  
@@ -69,6 +62,5 @@ GetFilePart()
 ...Part Received  
 Save part to memory  
 ]  
-GetFileCheckSum()  
 Save file to disk  
 }  
