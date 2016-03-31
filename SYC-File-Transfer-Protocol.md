@@ -39,7 +39,7 @@ bool CheckSumReady
 int CheckSum
   
 request  
-CloseFile(guid FileHandle)  
+CloseHandle(guid Handle)  
   
   
   
