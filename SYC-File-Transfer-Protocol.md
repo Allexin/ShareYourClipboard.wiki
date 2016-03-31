@@ -1,6 +1,6 @@
 Network methods(over TCP):  
 request  
-GetCurrentClipboardFiles()  
+OpenCurrentClipboardFiles()  
 response  
 CurrentClipboardFiles  
 guid ClipboardHandle  
