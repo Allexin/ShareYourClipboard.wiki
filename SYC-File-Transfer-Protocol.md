@@ -4,9 +4,10 @@ OpenCurrentClipboardFiles()
 response  
 CurrentClipboardFiles  
 guid ClipboardHandle  
-int TotalSize
+int TotalSize  
 int ItemsCount  
 [node   
+      int RelativeFileName  
       int Size  
       bool IsDir  
       bool IsExecutable  
