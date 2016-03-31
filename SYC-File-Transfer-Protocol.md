@@ -23,7 +23,7 @@ bool IsExecutable
 int Size  
   
 request  
-GetFilePart(guid FileHandle, int start, int size)  
+GetFilePart(guid ClipboardHandle, guid FileHandle, int start, int size)  
 response  
 FilePart  
 guid FileHandle  
@@ -31,7 +31,10 @@ int ResponseDataSize(equal size)
 [char] data  
   
 request  
-CloseHandle(guid Handle)  
+CloseFile(guid ClipboardHandle, guid FileHandle)  
+
+request  
+CloseClipboard(guid ClipboardHandle)  
   
   
   
